@@ -1,0 +1,369 @@
+0000 p ['BodyText'] breaks=[] sect=False 
+0001 p ['BodyText'] breaks=[] sect=False 
+0002 p ['BodyText'] breaks=[] sect=False 
+0003 p ['Heading3'] breaks=[] sect=False VISVESVARAYA TECHNOLOGICAL UNIVERSITY
+0004 p [] breaks=[] sect=False “JNANA SANGAMA”, BELAGAVI – 590 018
+0005 p ['BodyText'] breaks=[] sect=False 
+0006 p ['BodyText'] breaks=[] sect=False 
+0007 p ['BodyText'] breaks=[] sect=False 
+0008 p ['BodyText'] breaks=[] sect=False 
+0009 p ['BodyText'] breaks=[] sect=False 
+0010 p ['BodyText'] breaks=[] sect=False 
+0011 p ['BodyText'] breaks=[] sect=False 
+0012 p [] breaks=[] sect=False Major Project (BIS785) 
+0013 p [] breaks=[] sect=False on
+0014 p [] breaks=[] sect=False “NIE Research Publication Management System”
+0015 p [] breaks=[] sect=False Submitted in the partial fulfilment of the requirements for the award of the Degree of
+0016 p ['BodyText'] breaks=[] sect=False 
+0017 p [] breaks=[] sect=False Bachelor of Engineering 
+0018 p [] breaks=[] sect=False in the Department of
+0019 p [] breaks=[] sect=False Information Science and Engineering
+0020 p ['BodyText'] breaks=[] sect=False 
+0021 p [] breaks=[] sect=False Submitted by
+0022 p ['BodyText'] breaks=[] sect=False 
+0023 p [] breaks=[] sect=False Abhigyan Kumar4NI23IS004
+0024 p [] breaks=[] sect=False 
+0025 p [] breaks=[] sect=False 
+0026 p ['BodyText'] breaks=[] sect=False 
+0027 p [] breaks=[] sect=False Under the Guidance of
+0028 p ['BodyText'] breaks=[] sect=False 
+0029 p ['BodyText'] breaks=[] sect=False Dr. Nandini B MAssociate Professor & Deputy Dean (R&D)
+0030 p ['BodyText'] breaks=[] sect=False 
+0031 p ['BodyText'] breaks=[] sect=False 
+0032 p ['BodyText'] breaks=[] sect=False 
+0033 p [] breaks=[] sect=False  The National Institute of Engineering
+0034 p [] breaks=[] sect=False                      (An Autonomous Institute under Visvesvaraya Technological University,Belagavi)
+0035 p [] breaks=[] sect=False No 50, Koorgalli Village, Hootagalli Industrial Area, next to BEML, Mysuru, Karnataka – 570018
+0036 p [] breaks=[] sect=False 
+0037 p [] breaks=[] sect=True 2026-2027
+0038 p ['BodyText'] breaks=[] sect=False 
+0039 p ['BodyText'] breaks=[] sect=False 
+0040 p ['BodyText'] breaks=[] sect=False 
+0041 p [] breaks=[] sect=False The National Institute of Engineering
+0042 p [] breaks=[] sect=False          An Autonomous Institute under Visvesvaraya Technological University,Belagavi
+0043 p [] breaks=[] sect=False         Koorgalli Village, Hootagalli Industrial Area,Mysuru, Karnataka – 570018
+0044 p [] breaks=[] sect=False                                          Recognized by AICTE.New Delhi
+0045 p [] breaks=[] sect=False                       Credited by National Board of Accreditation, New Delhi
+0046 p [] breaks=[] sect=False 
+0047 p [] breaks=[] sect=False     Department of Information Science and Engineering
+0048 p ['BodyText'] breaks=[] sect=False 
+0049 p ['BodyText'] breaks=[] sect=False 
+0050 p ['BodyText'] breaks=[] sect=False 
+0051 p ['Heading2'] breaks=[] sect=False CERTIFICATE
+0052 p ['BodyText'] breaks=[] sect=False 
+0053 p ['BodyText'] breaks=[] sect=False 
+0054 p [] breaks=[] sect=False Certified that the Major Project (BIS785) work entitled “NIE Research Publication Management System” is the Bonafide work done by Abhigyan Kumar – 4NI23IS004 in partial fulfillment for the requirements of the final year B.E in Information Science & Engineering prescribed by The National Institute of Engineering, Autonomous Institution under Visvesvaraya Technological University, Belagavi. It is certified that all corrections/suggestions indicated for Internal Assessment have been incorporated. The project report has been approved as it satisfies the academic requirements in respect of the Major Project prescribed for the eighth semester accredited to NBA.
+0055 p ['BodyText'] breaks=[] sect=False 
+0056 p ['BodyText'] breaks=[] sect=False 
+0057 p ['BodyText'] breaks=[] sect=False 
+0058 p ['BodyText'] breaks=[] sect=False 
+0059 p ['BodyText'] breaks=[] sect=False 
+0060 p ['BodyText'] breaks=[] sect=False 
+0061 p [] breaks=[] sect=True 
+0062 p [] breaks=[] sect=False Signature of Guide
+0063 p [] breaks=[] sect=False Dr. Nandini BevoorMahalingappaAssociate ProfessorDeputy Dean (R&D)
+0064 p [] breaks=[] sect=False Dept. of CSE, NIE, Mysuru
+0065 p [] breaks=['column'] sect=False Signature of Hod
+0066 p [] breaks=[] sect=False Dr. Shashank DhananjayaAssociate Professor & HOD
+0067 p [] breaks=[] sect=False Dept of ISE, NIE, Mysuru
+0068 p [] breaks=['column'] sect=False Signature of Principal
+0069 p [] breaks=[] sect=False Dr. Nagendra Parashar
+0070 p [] breaks=[] sect=False NIE, Mysuru.
+0071 p [] breaks=[] sect=True 
+0072 p ['BodyText'] breaks=[] sect=False 
+0073 p ['BodyText'] breaks=[] sect=False 
+0074 p [] breaks=[] sect=False Viva-Voce:
+0075 p [] breaks=[] sect=False Name of the ExaminersSignature with Date
+0076 p ['BodyText'] breaks=[] sect=False 
+0077 p ['ListParagraph'] breaks=[] sect=False 
+0078 p ['BodyText'] breaks=[] sect=False 
+0079 p ['ListParagraph'] breaks=[] sect=False 
+0080 p [] breaks=[] sect=True 
+0081 p ['BodyText'] breaks=[] sect=False 
+0082 p ['BodyText'] breaks=[] sect=False 
+0083 p ['BodyText'] breaks=[] sect=False 
+0084 p ['BodyText'] breaks=[] sect=False 
+0085 p ['BodyText'] breaks=[] sect=False 
+0086 p [] breaks=[] sect=False DECLARATION
+0087 p ['BodyText'] breaks=[] sect=False 
+0088 p ['BodyText'] breaks=[] sect=False 
+0089 p ['BodyText'] breaks=[] sect=False 
+0090 p [] breaks=[] sect=False I, Abhigyan Kumar bearing 4NI23IS004 student of 8th semester of UG programme, Department of Information Science and Engineering, The National Institute of Engineering, Mysuru hereby declare that the Major Project (BIS785) work entitled “NIE Research Publication Management System” has been carried out by me under the guidance of Dr. Nandini B M, Associate Professor & Deputy Dean (R&D), Department of Computer Science and Engineering.
+0091 p ['BodyText'] breaks=[] sect=False 
+0092 p [] breaks=[] sect=False This project work is submitted to The National Institute of Engineering, Mysuru, (An Autonomous institute under VTU, Belagavi) in partial fulfillment of the Major Project (BIS785) requirements for the award of degree in Information Science and Engineering, during the academic year 2026-2027. This written submission represents a record of original work and I have adequately cited and referenced the original sources.
+0093 p ['BodyText'] breaks=[] sect=False 
+0094 p [] breaks=[] sect=False Further the matter embodied in this thesis has not been submitted to any other University or Institution for the award of any degree.
+0095 p ['BodyText'] breaks=[] sect=False 
+0096 p ['BodyText'] breaks=[] sect=False 
+0097 p ['BodyText'] breaks=[] sect=False 
+0098 p [] breaks=[] sect=False Place: Mysuru Date: 
+0099 p [] breaks=[] sect=False 
+0100 p [] breaks=[] sect=True Abhigyan Kumar                 Student Signature
+0101 p ['BodyText'] breaks=[] sect=False 
+0102 p ['BodyText'] breaks=[] sect=False 
+0103 p ['BodyText'] breaks=[] sect=False 
+0104 p ['BodyText'] breaks=[] sect=False 
+0105 p ['BodyText'] breaks=[] sect=False 
+0106 p ['BodyText'] breaks=[] sect=False 
+0107 p ['BodyText'] breaks=[] sect=False 
+0108 p ['BodyText'] breaks=[] sect=False 
+0109 p ['Heading3'] breaks=[] sect=False ABSTRACT
+0110 p [] breaks=[] sect=False Research publication information is often maintained using spreadsheets or separate departmental records. Although spreadsheets are easy to start with, they can become difficult to manage as the number of publications, faculty members, departments, and review activities increases. Manual tracking can lead to inconsistent data, duplicate records, limited visibility into approval status, and time-consuming preparation of institutional reports.
+0111 p [] breaks=[] sect=False The NIE Research Publication Management System is proposed as a centralized web application for managing the publication lifecycle. The system provides two primary roles: USER and ADMIN. Faculty users can create publication records, save drafts, submit entries for review, upload supporting documents, and track the status of their submissions. Administrators can review submitted publications, approve or reject them, request corrections, manage users and departments, and view analytics derived from the database.
+0112 p [] breaks=[] sect=False The proposed technology stack consists of Next.js with the App Router, TypeScript, PostgreSQL, Prisma ORM, Auth.js for authentication, Tailwind CSS and shadcn/ui for the interface, Zod for input validation, and Recharts for data visualization. A normalized relational data model is planned for users, departments, publications, authors, approval history, documents, notifications, and audit records. The system also includes a planned migration workflow for importing legacy spreadsheet records after validation, normalization, and duplicate checks.
+0113 p [] breaks=[] sect=False The expected outcome is a maintainable platform that improves publication tracking, supports a transparent approval workflow, and provides administrators with dynamic department-wise and institution-wide analytics. Quantitative results, screenshots, and test outcomes should be added after the system has been implemented and evaluated.
+0114 p ['BodyText'] breaks=[] sect=False 
+0115 p [] breaks=[] sect=True 
+0116 p ['BodyText'] breaks=[] sect=False 
+0117 p ['BodyText'] breaks=[] sect=False 
+0118 p ['BodyText'] breaks=[] sect=False 
+0119 p ['Heading3'] breaks=[] sect=False ACKNOWLEDGEMENTS
+0120 p ['BodyText'] breaks=[] sect=False 
+0121 p ['BodyText'] breaks=[] sect=False The progress achieved during the initial phase of this Major Project has been made possible through the valuable guidance, support, and encouragement of several individuals. I sincerely express my gratitude to everyone who has contributed to and supported me in the work completed so far.
+0122 p ['BodyText'] breaks=[] sect=False 
+0123 p ['BodyText'] breaks=[] sect=False I express my profound thanks to Dr. Nagendra Parashar, Principal, NIE, Mysuru, for the valuable support, encouragement, and motivation throughout the course of this project.
+0124 p ['BodyText'] breaks=[] sect=False 
+0125 p ['BodyText'] breaks=[] sect=False I am grateful to Dr. Shashank Dhananjaya, Associate Professor and HOD, Department of Information Science & Engineering, NIE, Mysuru, for his continuous support and encouragement in facilitating the progress of this project.
+0126 p ['BodyText'] breaks=[] sect=False 
+0127 p ['BodyText'] breaks=[] sect=False I sincerely extend my heartfelt thanks to my Guide, Dr. Nandini Bevoor Mahalingappa, Associate Professor & Deputy Dean (R&D), Department of Computer Science and Engineering, NIE, Mysuru, for her valuable guidance, technical expertise, constructive suggestions, encouragement, and continuous support throughout the work completed during this phase of the project.
+0128 p ['BodyText'] breaks=[] sect=False 
+0129 p [] breaks=[] sect=False I sincerely thank the Major Project Coordinators, Dr. Rajeshwari D, Associate Professor, and Ms. Manasa U, Assistant Professor, ISE, NIE, Mysuru, for their coordination and support.
+0130 p ['BodyText'] breaks=[] sect=False 
+0131 p ['BodyText'] breaks=[] sect=False I thank my friends and classmates for their cooperation and technical assistance. I am also deeply grateful to my parents for their constant encouragement, motivation, and unwavering support throughout this project.
+0132 p [] breaks=[] sect=False 
+0133 p [] breaks=[] sect=True Abhigyan Kumar (4NI23IS004)
+0134 p ['ReportHeading1'] breaks=[] sect=False TABLE OF CONTENTS
+0135 tbl [] breaks=[] sect=False SectionPage No.CHAPTER 1: INTRODUCTION11.1 Overview11.2 Objectives11.3 Need of the Project11.4 Existing System and Drawbacks11.5 Proposed System2CHAPTER 2: LITERATURE SURVEY22.1 Research Information Management Systems22.2 Workflow and Approval Management22.3 Relational Database Design22.4 Web Application Security and Access Control22.5 Data Visualization and Institutional Analytics32.6 Summary and Research Gap3CHAPTER 3: SYSTEM REQUIREMENTS AND SPECIFICATIONS33.1 Software Requirements33.2 Hardware Requirements33.3 Functional Requirements33.4 Non-Functional Requirements4CHAPTER 4: SYSTEM DESIGN AND ANALYSIS54.1 High-Level Design54.2 Detailed-Level Design54.3 Publication Workflow / Sequence64.4 Use Case Design64.5 Functional Use Case Specifications6CHAPTER 5: IMPLEMENTATION65.1 Application Modules65.1.1 Authentication and Role-Based Access65.1.2 Publication Submission Module75.1.3 Administrative Approval Module75.1.4 Analytics and Reporting Module75.1.5 Excel Import and Data Quality7CHAPTER 6: SYSTEM TESTING76.1 Types of Testing76.2 Test Cases86.3 Detailed Test Case Breakdown8CHAPTER 7: RESULTS AND SCREENSHOTS97.1 Login and Role-Based Landing Pages97.2 User Dashboard and Publication Form107.3 Admin Approval Queue127.4 Dynamic Analytics Dashboard137.5 Excel Import and Data Quality14CHAPTER 8: CONCLUSION AND FUTURE ENHANCEMENTS168.1 Conclusion168.2 Future Enhancements16CHAPTER 9: REFERENCES17
+0136 p ['ReportNormal'] breaks=[] sect=False 
+0137 p ['ReportNormal'] breaks=['page'] sect=False 
+0138 p ['ReportHeading1'] breaks=[] sect=False LIST OF FIGURES
+0139 tbl [] breaks=[] sect=False Figure No.DescriptionPage No.Fig. 4.1High-Level Architecture of the Publication Management System5 (placeholder)Fig. 4.2Detailed Component and Data Flow Diagram5 (placeholder)Fig. 4.3Publication Submission and Approval Sequence Diagram6 (placeholder)Fig. 4.4USER and ADMIN Use Case Diagram6 (placeholder)Fig. 5.1Authentication and Role-Based Access ScreensNot insertedFig. 5.2Publication Submission FormNot insertedFig. 5.3Admin Approval and Review InterfaceNot insertedFig. 5.4Dynamic Analytics DashboardNot insertedFig. 7.1Login Screen10Fig. 7.2User Dashboard10Fig. 7.3Admin Approval Queue13Fig. 7.4Analytics Dashboard13–14Fig. 7.5Excel Import Preview15
+0140 p ['ReportNormal'] breaks=[] sect=False 
+0141 p ['ReportHeading1'] breaks=[] sect=False LIST OF TABLES
+0142 tbl [] breaks=[] sect=False Table No.DescriptionPage No.Table 3.1Software Requirements3Table 3.2Hardware Requirements3Table 3.3Functional Requirements3Table 3.4Non-Functional Requirements4Table 6.1System Test Cases8
+0143 p ['ReportNormal'] breaks=[] sect=False 
+0144 p [] breaks=[] sect=True 
+0145 p ['ReportHeading1'] breaks=[] sect=False CHAPTER 1: INTRODUCTION
+0146 p ['ReportHeading2'] breaks=[] sect=False 1.1 Overview
+0147 p ['ReportNormal'] breaks=[] sect=False Research publications are important indicators of academic and institutional research activity. Institutions need to record publication metadata, associate publications with faculty and departments, verify supporting evidence, track review decisions, and prepare periodic reports. When this information is managed through separate spreadsheets, the process can become fragmented and difficult to audit.
+0148 p ['ReportNormal'] breaks=[] sect=False The NIE Research Publication Management System is designed as a centralized web application that brings publication entry, administrative review, record management, and analytics into one system. The application separates the faculty-facing workflow from administrative operations through role-based access.
+0149 p ['ReportHeading2'] breaks=[] sect=False 1.2 Objectives
+0150 p ['ReportNormal'] breaks=[] sect=False To provide a centralized system for creating, updating, and tracking research publication records.
+0151 p ['ReportNormal'] breaks=[] sect=False To implement USER and ADMIN roles with server-side authentication and authorization.
+0152 p ['ReportNormal'] breaks=[] sect=False To support draft saving, publication submission, review, approval, rejection, and revision requests.
+0153 p ['ReportNormal'] breaks=[] sect=False To store publication metadata and relationships in a normalized PostgreSQL database.
+0154 p ['ReportNormal'] breaks=[] sect=False To provide dynamic analytics for publication trends, departments, indexing categories, quartiles, and publication status.
+0155 p ['ReportNormal'] breaks=[] sect=False To support controlled migration of existing spreadsheet records through validation and duplicate detection.
+0156 p ['ReportNormal'] breaks=[] sect=False To improve traceability through approval history, notifications, and audit records.
+0157 p ['ReportHeading2'] breaks=[] sect=False 1.3 Need of the Project
+0158 p ['ReportNormal'] breaks=[] sect=False A spreadsheet-based process may be sufficient for small datasets but becomes harder to govern as records and contributors increase. Multiple copies of a workbook can create conflicting versions; status updates may be missed; data fields may be entered inconsistently; and preparing department-level reports may require manual filtering and formulas. A centralized application can standardize data entry, apply access rules, and calculate analytics from a single database.
+0159 p ['ReportHeading2'] breaks=[] sect=False 1.4 Existing System and Drawbacks
+0160 p ['ReportNormal'] breaks=[] sect=False The existing approach considered for this project is a static spreadsheet-based publication tracker and its associated analytics. The exact workbook fields and business rules should be confirmed during data analysis. Common limitations of spreadsheet-centric workflows include:
+0161 p ['ReportNormal'] breaks=[] sect=False Limited concurrent workflow management and no dedicated role-specific experience.
+0162 p ['ReportNormal'] breaks=[] sect=False Manual status tracking and no structured approval history.
+0163 p ['ReportNormal'] breaks=[] sect=False Duplicate or inconsistent values for departments, publication types, indexing, and status.
+0164 p ['ReportNormal'] breaks=[] sect=False Difficulty enforcing who may edit, approve, or view records.
+0165 p ['ReportNormal'] breaks=[] sect=False Analytics that may depend on formulas or manual updates.
+0166 p ['ReportNormal'] breaks=[] sect=False Limited auditability for administrative changes and publication corrections.
+0167 p ['ReportHeading2'] breaks=[] sect=False 1.5 Proposed System
+0168 p ['ReportNormal'] breaks=[] sect=False The proposed system is a full-stack web application built with Next.js and TypeScript. PostgreSQL stores application data, while Prisma provides type-safe database access. Faculty users can create publication entries and submit them for review. Administrators can review records and make approval decisions. The analytics dashboard queries database data rather than relying on hardcoded values.
+0169 p ['ReportNormal'] breaks=[] sect=False Role-specific dashboards and route protection.
+0170 p ['ReportNormal'] breaks=[] sect=False Publication submission forms with server-side validation.
+0171 p ['ReportNormal'] breaks=[] sect=False Admin approval queue with comments and status history.
+0172 p ['ReportNormal'] breaks=[] sect=False Relational storage for publications, authors, departments, documents, and users.
+0173 p ['ReportNormal'] breaks=[] sect=False Dynamic charts, KPI cards, filters, and report exports.
+0174 p ['ReportNormal'] breaks=[] sect=False Validated import workflow for legacy Excel data.
+0175 p ['ReportHeading1'] breaks=[] sect=False CHAPTER 2: LITERATURE SURVEY
+0176 p ['ReportNormal'] breaks=[] sect=False This chapter summarizes the concepts and technical practices relevant to the proposed system. The final academic submission should include verified bibliographic details and any institution-required citation style. The topics below are a starting point for the literature review rather than claims that a formal systematic review has already been completed.
+0177 p ['ReportHeading2'] breaks=[] sect=False 2.1 Research Information Management Systems
+0178 p ['ReportNormal'] breaks=[] sect=False Research information management systems organize scholarly output and related institutional metadata. Typical records include titles, publication types, authors, affiliations, dates, identifiers such as DOI, indexing information, and links to supporting documents. A centralized model can improve consistency and make reporting more repeatable than separate spreadsheets.
+0179 p ['ReportHeading2'] breaks=[] sect=False 2.2 Workflow and Approval Management
+0180 p ['ReportNormal'] breaks=[] sect=False Workflow management systems represent work as explicit states and transitions. For publication administration, a record may move from DRAFT to SUBMITTED, UNDER_REVIEW, REVISION_REQUIRED, APPROVED, REJECTED, and eventually PUBLISHED when publication evidence is confirmed. State transitions should be validated on the server, and each administrative action should preserve the actor, timestamp, decision, and comment.
+0181 p ['ReportHeading2'] breaks=[] sect=False 2.3 Relational Database Design
+0182 p ['ReportNormal'] breaks=[] sect=False Relational database normalization reduces duplication and supports consistent relationships. In this project, users are associated with departments, publications are associated with submitting users, and authors may be linked to publications through a junction table. Approval actions and documents are represented as related records instead of being embedded as unstructured text in the publication row.
+0183 p ['ReportHeading2'] breaks=[] sect=False 2.4 Web Application Security and Access Control
+0184 p ['ReportNormal'] breaks=[] sect=False Authentication verifies identity, while authorization determines what an authenticated user may do. Role-based access control can distinguish faculty actions from administrative actions. Security must be enforced in server-side operations and data-access queries, not only by hiding navigation links. Ownership checks are required to prevent a user from reading or modifying another user's private submission.
+0185 p ['ReportHeading2'] breaks=[] sect=False 2.5 Data Visualization and Institutional Analytics
+0186 p ['ReportNormal'] breaks=[] sect=False A useful institutional dashboard combines high-level indicators with filters and drill-down views. KPI definitions must be explicit—for example, whether a count includes submitted, approved, or only published records. Charts should be calculated from the database, respond to filters, and include loading, empty, and error states. Department targets should be configurable rather than hardcoded if institutional policy may change.
+0187 p ['ReportHeading2'] breaks=[] sect=False 2.6 Summary and Research Gap
+0188 p ['ReportNormal'] breaks=[] sect=False The project addresses the practical gap between spreadsheet tracking and a controlled application workflow. Its contribution is the integration of structured publication entry, role-based approval, normalized data storage, and dynamic analytics in one web application. Evaluation should establish whether the implementation improves data consistency, traceability, and report generation compared with the previous process.
+0189 p ['ReportHeading1'] breaks=[] sect=False CHAPTER 3: SYSTEM REQUIREMENTS AND SPECIFICATIONS
+0190 p ['ReportHeading2'] breaks=[] sect=False 3.1 Software Requirements
+0191 tbl [] breaks=[] sect=False ComponentProposed Technology / PurposeFrontend and application frameworkNext.js App Router with React and TypeScriptStyling and UITailwind CSS and shadcn/uiDatabasePostgreSQLORMPrismaAuthenticationAuth.js or an institution-approved authentication providerValidationZod for server-side and form validationChartsRechartsDevelopment toolsNode.js, npm, Git, VS Code or equivalentDeployment (proposed)Next.js hosting platform and managed PostgreSQL; final choice to be confirmedFile storageLocal development storage; production object storage to be configured
+0192 p ['ReportNormal'] breaks=[] sect=False 
+0193 p ['ReportHeading2'] breaks=[] sect=False 3.2 Hardware Requirements
+0194 tbl [] breaks=[] sect=False HardwareMinimum / RecommendedDevelopment computerModern laptop/desktop capable of running Node.js and a local browserMemory8 GB RAM recommended for development; actual needs depend on toolsStorageSufficient free space for source code, dependencies, database, and test filesNetworkInternet access for package installation and remote database/hosting if usedClient deviceModern browser on desktop or mobile
+0195 p ['ReportNormal'] breaks=[] sect=False 
+0196 p ['ReportHeading2'] breaks=[] sect=False 3.3 Functional Requirements
+0197 p ['ReportNormal'] breaks=[] sect=False FR1: Users must be able to sign in and sign out securely.
+0198 p ['ReportNormal'] breaks=[] sect=False FR2: The application must distinguish USER and ADMIN permissions.
+0199 p ['ReportNormal'] breaks=[] sect=False FR3: Users must create drafts and submit publication records for review.
+0200 p ['ReportNormal'] breaks=[] sect=False FR4: Users must view the status and review comments for their own records.
+0201 p ['ReportNormal'] breaks=[] sect=False FR5: Admins must list, filter, and review submitted publications.
+0202 p ['ReportNormal'] breaks=[] sect=False FR6: Admins must approve, reject, or request changes with an appropriate comment where required.
+0203 p ['ReportNormal'] breaks=[] sect=False FR7: The system must preserve approval history and important administrative audit events.
+0204 p ['ReportNormal'] breaks=[] sect=False FR8: Admins must view publication analytics and filter them by supported dimensions.
+0205 p ['ReportNormal'] breaks=[] sect=False FR9: The system should support importing legacy Excel data after validation and preview.
+0206 p ['ReportNormal'] breaks=[] sect=False FR10: The system should support report export and controlled document access if implemented.
+0207 p ['ReportHeading2'] breaks=[] sect=False 3.4 Non-Functional Requirements
+0208 p ['ReportNormal'] breaks=[] sect=False Security: server-side role checks, ownership checks, validated inputs, secure session handling, and protected document access.
+0209 p ['ReportNormal'] breaks=[] sect=False Reliability: database constraints and transactions for operations that update status and history together.
+0210 p ['ReportNormal'] breaks=[] sect=False Usability: clear forms, field-level errors, readable tables, and responsive layouts.
+0211 p ['ReportNormal'] breaks=[] sect=False Maintainability: modular components, reusable validation and authorization helpers, and documented schema.
+0212 p ['ReportNormal'] breaks=[] sect=False Performance: indexed search/filter fields and paginated tables for larger datasets.
+0213 p ['ReportNormal'] breaks=[] sect=False Data integrity: controlled status values, foreign keys, duplicate detection, and consistent KPI definitions.
+0214 p ['ReportNormal'] breaks=[] sect=False Accessibility: keyboard-operable controls, clear labels, and adequate contrast.
+0215 p ['ReportHeading1'] breaks=[] sect=False CHAPTER 4: SYSTEM DESIGN AND ANALYSIS
+0216 p ['ReportHeading2'] breaks=[] sect=False 4.1 High-Level Design
+0217 p ['ReportNormal'] breaks=[] sect=False The application follows a web-based three-layer design. The presentation layer contains the user and admin interfaces. The application layer contains authentication, authorization, validation, publication workflow logic, analytics queries, and import processing. The data layer is PostgreSQL accessed through Prisma.
+0218 tbl [] breaks=[] sect=False LayerResponsibilitiesPresentationLogin, user dashboard, publication forms, admin approval queue, analytics, reportsApplicationSession verification, role checks, ownership checks, business rules, validation, status transitionsData accessPrisma queries, transactions, pagination, aggregation, database constraintsDatabaseUsers, departments, publications, authors, approvals, documents, notifications, audit logsOptional storageSupporting files stored outside the database with metadata and protected access
+0219 p ['ReportNormal'] breaks=[] sect=False 
+0220 p ['ReportNormal'] breaks=[] sect=False [Insert Figure 4.1: High-Level Architecture Diagram here.]
+0221 p ['ReportHeading2'] breaks=[] sect=False 4.2 Detailed-Level Design
+0222 p ['ReportNormal'] breaks=[] sect=False The browser sends requests to the Next.js application. Protected server-side operations validate the session and role before accessing data. Prisma executes database operations. Publication updates that must remain consistent with approval history and audit logs should use a transaction. Analytics queries aggregate records according to documented KPI definitions.
+0223 p ['ReportNormal'] breaks=[] sect=False Core entities proposed for the relational model include User, Department, Publication, PublicationAuthor, Author, Approval, PublicationDocument, Notification, AuditLog, and ImportBatch. The exact schema should be adjusted after the source workbook and required reporting rules have been reviewed.
+0224 tbl [] breaks=[] sect=False EntityPurposeUserIdentity, role, department, designation, account stateDepartmentCanonical department and optional target configurationPublicationPublication metadata, owner, status, and key datesAuthor / PublicationAuthorSupport multiple internal and external authors per publicationApprovalReview decision, reviewer, comment, and timestampPublicationDocumentFile metadata and secure storage keyNotificationIn-app user/admin notificationsAuditLogTraceable record of important changesImportBatchSummary of each spreadsheet import and its validation outcome
+0225 p ['ReportNormal'] breaks=[] sect=False 
+0226 p ['ReportNormal'] breaks=[] sect=False [Insert Figure 4.2: Detailed Entity Relationship / Data Flow Diagram here.]
+0227 p ['ReportHeading2'] breaks=[] sect=False 4.3 Publication Workflow / Sequence
+0228 p ['ReportNormal'] breaks=[] sect=False The proposed workflow begins when a faculty user saves a draft. On submission, the server validates the record and moves it into the review queue. An administrator may approve it, reject it, or request changes. A revision-required record can be edited by its owner and resubmitted. The publication status is the current state; the approval history records how the state changed.
+0229 p ['ReportNormal'] breaks=[] sect=False [Insert Figure 4.3: Publication Submission and Approval Sequence Diagram here.]
+0230 p ['ReportHeading2'] breaks=[] sect=False 4.4 Use Case Design
+0231 p ['ReportNormal'] breaks=[] sect=False The primary actors are USER and ADMIN. USER use cases include login, create/edit draft, submit publication, upload documents, view status, and respond to revision requests. ADMIN use cases include review queue management, approve/reject/request changes, publication search, user and department management, analytics, import validation, and report generation.
+0232 p ['ReportNormal'] breaks=[] sect=False [Insert Figure 4.4: USER and ADMIN Use Case Diagram here.]
+0233 p ['ReportHeading2'] breaks=[] sect=False 4.5 Functional Use Case Specifications
+0234 p ['ReportHeading3'] breaks=[] sect=False UC1 – Sign In
+0235 p ['ReportNormal'] breaks=[] sect=False Actor: USER or ADMIN. Precondition: the account exists and is active. Main flow: the actor enters credentials; the server verifies them; a session is established; the application routes the actor to the appropriate dashboard. Failure flow: invalid credentials or inactive accounts receive a safe error message.
+0236 p ['ReportHeading3'] breaks=[] sect=False UC2 – Create and Submit Publication
+0237 p ['ReportNormal'] breaks=[] sect=False Actor: USER. Precondition: authenticated user. Main flow: enter publication details, validate required fields, save as draft or submit. On submission, the server verifies ownership and business rules and records the state transition. The record then becomes available in the admin review queue.
+0238 p ['ReportHeading3'] breaks=[] sect=False UC3 – Review Publication
+0239 p ['ReportNormal'] breaks=[] sect=False Actor: ADMIN. Precondition: authenticated administrator and publication awaiting review. Main flow: inspect metadata and documents; select approve, reject, or request changes; provide a comment when required; update status and record approval/audit entries transactionally; notify the submitting user.
+0240 p ['ReportHeading3'] breaks=[] sect=False UC4 – View Analytics
+0241 p ['ReportNormal'] breaks=[] sect=False Actor: ADMIN. Precondition: authenticated administrator. Main flow: choose filters; server queries the database; KPI cards and charts are rendered from the returned aggregate data. Empty results and query failures must be handled explicitly.
+0242 p ['ReportHeading3'] breaks=[] sect=False UC5 – Import Legacy Spreadsheet
+0243 p ['ReportNormal'] breaks=[] sect=False Actor: ADMIN. Main flow: upload workbook; parse and validate rows; normalize controlled fields; flag duplicates and invalid rows; preview the proposed changes; confirm import; record the batch summary. The original workbook should remain unchanged.
+0244 p ['ReportHeading1'] breaks=[] sect=False CHAPTER 5: IMPLEMENTATION
+0245 p ['ReportNormal'] breaks=[] sect=False This chapter describes the planned implementation modules. Update each subsection with actual source-code references, screenshots, and verified behavior after the corresponding functionality is completed.
+0246 p ['ReportHeading2'] breaks=[] sect=False 5.1 Application Modules
+0247 p ['ReportHeading3'] breaks=[] sect=False 5.1.1 Authentication and Role-Based Access
+0248 p ['ReportNormal'] breaks=[] sect=False Authentication is responsible for establishing the user's identity and session. Authorization helpers should enforce role restrictions for server actions and route handlers. USER operations must include ownership checks when reading or modifying a publication. ADMIN-only operations include review decisions, user management, institutional analytics, and imports.
+0249 p ['ReportNormal'] breaks=[] sect=False Suggested protected areas include /user/* and /admin/*. Route-level checks improve navigation and user experience, but all data-changing operations must independently enforce authorization.
+0250 p ['ReportHeading3'] breaks=[] sect=False 5.1.2 Publication Submission Module
+0251 p ['ReportNormal'] breaks=[] sect=False The publication form should group fields into basic information, authors, journal or conference details, indexing, dates, links, funding/collaboration, and documents. Zod schemas validate input on the server. The form should support Save Draft and Submit for Approval, with clear field-level errors and status feedback.
+0252 p ['ReportNormal'] breaks=[] sect=False A publication may have multiple authors. A normalized author relationship avoids storing all author names as a single comma-separated string. Controlled fields such as publication type, status, quartile, and indexing should use canonical values.
+0253 p ['ReportHeading3'] breaks=[] sect=False 5.1.3 Administrative Approval Module
+0254 p ['ReportNormal'] breaks=[] sect=False The approval queue should list submissions awaiting review and support filtering by department, publication type, status, faculty, and date. The review page should show publication metadata, authors, documents, and prior decisions. Each decision should update the current status and create an approval history record. Related changes should be performed transactionally.
+0255 p ['ReportHeading3'] breaks=[] sect=False 5.1.4 Analytics and Reporting Module
+0256 p ['ReportNormal'] breaks=[] sect=False The admin dashboard should derive its data from PostgreSQL. Candidate KPIs include total records, published records, approved records, pending review, revision required, rejected, Q1/Q2 publications, Web of Science indexed records, and average citations where the source data supports it.
+0257 p ['ReportNormal'] breaks=[] sect=False Charts may include publications by year, department, status, publication type, quartile, indexing category, and research area. Filters should be applied consistently across all relevant widgets. KPI definitions must specify which statuses count and which date field determines the reporting year.
+0258 p ['ReportHeading3'] breaks=[] sect=False 5.1.5 Excel Import and Data Quality
+0259 p ['ReportNormal'] breaks=[] sect=False The import workflow should parse the workbook into a preview without immediately writing records. It should validate required fields, dates, status values, departments, DOI formatting where present, and possible duplicates. Values such as 'ECE', 'ECE ' and 'ece' should be mapped to one canonical department only after confirming that they represent the same department.
+0260 p ['ReportNormal'] breaks=[] sect=False An import batch should record who imported the data, when it occurred, and counts for successful rows, warnings, errors, and duplicates. The original spreadsheet should not be modified. Imported data should be checked against the expected analytics before the legacy workbook is retired.
+0261 p ['ReportHeading1'] breaks=[] sect=False CHAPTER 6: SYSTEM TESTING
+0262 p ['ReportHeading2'] breaks=[] sect=False 6.1 Types of Testing
+0263 p ['ReportNormal'] breaks=[] sect=False The following testing strategy is recommended. Mark a test as passed only after it has been executed against the implemented application and evidence has been recorded.
+0264 p ['ReportNormal'] breaks=[] sect=False Unit testing: validate individual schemas, KPI calculation functions, status transition rules, and normalization helpers.
+0265 p ['ReportNormal'] breaks=[] sect=False Integration testing: verify Prisma queries, database constraints, transactions, notification creation, and import processing.
+0266 p ['ReportNormal'] breaks=[] sect=False Functional testing: verify publication creation, draft saving, submission, approval, rejection, and revision workflows.
+0267 p ['ReportNormal'] breaks=[] sect=False Authorization testing: confirm that USER cannot access admin operations or another user's publication/document.
+0268 p ['ReportNormal'] breaks=[] sect=False UI testing: inspect form errors, loading states, empty states, filters, pagination, and responsive layouts.
+0269 p ['ReportNormal'] breaks=[] sect=False Import testing: exercise valid rows, invalid dates, missing fields, duplicate DOI/title, and unknown departments.
+0270 p ['ReportNormal'] breaks=[] sect=False Security testing: check direct endpoint access, malformed input, file upload validation, and session/role enforcement.
+0271 p ['ReportHeading2'] breaks=[] sect=False 6.2 Test Cases
+0272 tbl [] breaks=[] sect=False IDModuleTest DescriptionExpected ResultActual Result / StatusTC01AuthenticationSign in with valid credentialsCorrect role dashboard opensTo be testedTC02AuthorizationUSER attempts admin route/APIRequest is denied server-sideTo be testedTC03PublicationSave valid publication as draftDraft is stored and visible to ownerTo be testedTC04PublicationSubmit valid draftStatus changes to submitted and appears in queueTo be testedTC05OwnershipUser requests another user's recordAccess is deniedTo be testedTC06ApprovalAdmin requests changes with commentStatus/history/comment are saved and user notifiedTo be testedTC07ApprovalAdmin approves a pending recordStatus and audit history are updatedTo be testedTC08AnalyticsApply department and year filtersKPIs and charts reflect the filtersTo be testedTC09ImportUpload workbook with invalid rowsPreview identifies row-level errors before importTo be testedTC10Data integrityAttempt duplicate DOI where policy forbids itDuplicate is flagged or rejected according to policyTo be testedTC11DocumentsUnauthorized user requests a fileFile access is deniedTo be testedTC12ReportsExport a filtered reportExport contains filtered records and useful fieldsTo be tested
+0273 p ['ReportNormal'] breaks=[] sect=False 
+0274 p ['ReportHeading2'] breaks=[] sect=False 6.3 Detailed Test Case Breakdown
+0275 p ['ReportHeading3'] breaks=[] sect=False TC01 – Authentication
+0276 p ['ReportNormal'] breaks=[] sect=False Enter valid credentials for an active account. Verify that the server establishes a session and routes the user based on role. Repeat with invalid credentials and verify a safe error.
+0277 p ['ReportHeading3'] breaks=[] sect=False TC02 – Authorization
+0278 p ['ReportNormal'] breaks=[] sect=False Sign in as USER and directly request an admin route and protected server operation. Verify that the server denies access even if the UI link is manually entered.
+0279 p ['ReportHeading3'] breaks=[] sect=False TC03 – Draft Creation
+0280 p ['ReportNormal'] breaks=[] sect=False Complete required fields and save as draft. Verify the record is persisted, status remains DRAFT, and it appears only in the owner's list.
+0281 p ['ReportHeading3'] breaks=[] sect=False TC04 – Submission
+0282 p ['ReportNormal'] breaks=[] sect=False Submit a valid draft. Verify server validation, status transition, submission timestamp, and appearance in the admin queue.
+0283 p ['ReportHeading3'] breaks=[] sect=False TC05 – Ownership Check
+0284 p ['ReportNormal'] breaks=[] sect=False Change the publication identifier in the URL/request to another user's record. Verify the server returns an authorization failure or not-found response without exposing data.
+0285 p ['ReportHeading3'] breaks=[] sect=False TC06 – Revision Request
+0286 p ['ReportNormal'] breaks=[] sect=False As ADMIN, request changes with a comment. Verify the current status, approval history, audit event, and notification are recorded.
+0287 p ['ReportHeading3'] breaks=[] sect=False TC07 – Approval
+0288 p ['ReportNormal'] breaks=[] sect=False Approve a valid pending publication. Verify the state and history are updated consistently within a transaction.
+0289 p ['ReportHeading3'] breaks=[] sect=False TC08 – Analytics Filters
+0290 p ['ReportNormal'] breaks=[] sect=False Select a department and reporting year. Compare dashboard totals with a direct query or manually verified test dataset.
+0291 p ['ReportHeading3'] breaks=[] sect=False TC09 – Import Preview
+0292 p ['ReportNormal'] breaks=[] sect=False Upload a workbook containing valid and invalid rows. Verify the preview classifies records and no rows are imported before confirmation.
+0293 p ['ReportHeading3'] breaks=[] sect=False TC10 – Duplicate Detection
+0294 p ['ReportNormal'] breaks=[] sect=False Upload rows with repeated DOI or normalized title. Verify the import process identifies duplicates according to the agreed matching policy.
+0295 p ['ReportHeading1'] breaks=[] sect=False CHAPTER 7: RESULTS AND SCREENSHOTS
+0296 p ['ReportNormal'] breaks=[] sect=False This chapter is intended to present evidence from the running application. Because screenshots and execution results were not supplied with the project brief, the sections below are placeholders. Replace each placeholder with an actual screenshot and a short explanation after implementation.
+0297 p ['ReportHeading2'] breaks=[] sect=False 7.1 Login and Role-Based Landing Pages
+0298 p ['ReportNormal'] breaks=[] sect=False Insert the actual login screen and demonstrate that USER and ADMIN are routed to their respective dashboards. Include a brief note about authentication and access restrictions.
+0299 p ['ReportNormal'] breaks=[] sect=False 
+0300 p ['ReportHeading2'] breaks=[] sect=False 7.2 User Dashboard and Publication Form
+0301 p ['ReportNormal'] breaks=[] sect=False Insert screenshots of the user dashboard, publication list, create-publication form, and publication status details. Explain how draft saving and submission work.
+0302 p ['ReportNormal'] breaks=[] sect=False 
+0303 p ['ReportNormal'] breaks=[] sect=False 
+0304 p ['ReportNormal'] breaks=[] sect=False 
+0305 p ['ReportNormal'] breaks=[] sect=False 
+0306 p ['ReportNormal'] breaks=[] sect=False 
+0307 p ['ReportNormal'] breaks=[] sect=False 
+0308 p ['ReportHeading2'] breaks=[] sect=False 7.3 Admin Approval Queue
+0309 p ['ReportNormal'] breaks=[] sect=False Insert the admin queue and review detail page. Show the controls for approve, reject, and request changes, including comments and history where implemented.
+0310 p ['ReportNormal'] breaks=[] sect=False 
+0311 p ['ReportNormal'] breaks=[] sect=False 
+0312 p ['ReportHeading2'] breaks=[] sect=False 7.4 Dynamic Analytics Dashboard
+0313 p ['ReportNormal'] breaks=[] sect=False Insert the real dashboard with KPI cards, filters, and charts. State the date range, dataset, and KPI definitions used for the screenshot.
+0314 p ['ReportNormal'] breaks=[] sect=False 
+0315 p ['ReportNormal'] breaks=[] sect=False 
+0316 p ['ReportNormal'] breaks=[] sect=False 
+0317 p ['ReportNormal'] breaks=[] sect=False 
+0318 p ['ReportNormal'] breaks=[] sect=False 
+0319 p ['ReportHeading2'] breaks=[] sect=False 7.5 Excel Import and Data Quality
+0320 p ['ReportNormal'] breaks=[] sect=False If implemented, insert the upload/preview page showing validation warnings, errors, duplicates, and the confirmation step.
+0321 p ['ReportNormal'] breaks=[] sect=False 
+0322 p ['ReportNormal'] breaks=[] sect=False 
+0323 p ['ReportNormal'] breaks=[] sect=False 
+0324 p ['ReportNormal'] breaks=[] sect=False 
+0325 p ['ReportNormal'] breaks=[] sect=False 
+0326 p ['ReportNormal'] breaks=[] sect=False 
+0327 p ['ReportHeading1'] breaks=[] sect=False 
+0328 p ['ReportHeading1'] breaks=[] sect=False  CHAPTER 8: CONCLUSION AND FUTURE ENHANCEMENTS
+0329 p ['ReportNormal'] breaks=[] sect=False 
+0330 p ['ReportHeading2'] breaks=[] sect=False 8.1 Conclusion
+0331 p ['ReportNormal'] breaks=[] sect=False 
+0332 p ['ReportNormal'] breaks=[] sect=False The NIE Research Publication Management System is designed to replace fragmented spreadsheet-based publication tracking with a centralized web application. Its main capabilities are structured publication entry, a role-based administrative review process, relational storage, and database-driven analytics. The proposed architecture uses Next.js and TypeScript for the application, PostgreSQL for persistent data, and Prisma for type-safe database access.
+0333 p ['ReportNormal'] breaks=[] sect=False The value of the system depends on careful implementation of authorization, data validation, workflow state transitions, data migration, and KPI definitions. Once implemented, the system should be evaluated using the test cases in Chapter 6 and supported by actual screenshots and measured results in Chapter 7. This draft intentionally does not claim successful implementation or institutional deployment without supporting evidence.
+0334 p ['ReportNormal'] breaks=[] sect=False 
+0335 p ['ReportHeading2'] breaks=[] sect=False 8.2 Future Enhancements
+0336 p ['ReportNormal'] breaks=[] sect=False 
+0337 p ['ReportNormal'] breaks=[] sect=False Email notifications for submission and review decisions.
+0338 p ['ReportNormal'] breaks=[] sect=False Integration with DOI/Crossref metadata services where permitted.
+0339 p ['ReportNormal'] breaks=[] sect=False Advanced duplicate detection using DOI, normalized title, authors, and publication year.
+0340 p ['ReportNormal'] breaks=[] sect=False Scheduled reports and configurable department targets.
+0341 p ['ReportNormal'] breaks=[] sect=False Improved data quality scoring and bulk correction tools.
+0342 p ['ReportNormal'] breaks=[] sect=False Object storage for supporting documents with access-controlled downloads.
+0343 p ['ReportNormal'] breaks=[] sect=False Comprehensive automated regression tests, monitoring, and database backups.
+0344 p ['ReportNormal'] breaks=[] sect=False Optional integration with institutional identity management.
+0345 p ['ReportNormal'] breaks=[] sect=False 
+0346 p ['ReportNormal'] breaks=[] sect=False 
+0347 p ['ReportNormal'] breaks=[] sect=False 
+0348 p ['ReportNormal'] breaks=[] sect=False 
+0349 p ['ReportNormal'] breaks=[] sect=False 
+0350 p ['ReportNormal'] breaks=[] sect=False 
+0351 p ['ReportNormal'] breaks=[] sect=False 
+0352 p ['ReportNormal'] breaks=[] sect=False 
+0353 p ['ReportNormal'] breaks=[] sect=False 
+0354 p ['ReportNormal'] breaks=[] sect=False 
+0355 p ['ReportHeading1'] breaks=[] sect=False 
+0356 p ['ReportHeading1'] breaks=[] sect=False CHAPTER 9: REFERENCES
+0357 p ['ReportNormal'] breaks=[] sect=False 
+0358 p ['ReportNormal'] breaks=[] sect=False The references below are foundational documentation sources for the proposed technology stack. Add verified research papers about research information management, institutional repositories, workflow systems, and data quality before final academic submission. Follow the citation format required by the department.
+0359 p ['ReportNormal'] breaks=[] sect=False [1] Vercel, “Next.js Documentation.” Available: https://nextjs.org/docs
+0360 p ['ReportNormal'] breaks=[] sect=False [2] PostgreSQL Global Development Group, “PostgreSQL Documentation.” Available: https://www.postgresql.org/docs/
+0361 p ['ReportNormal'] breaks=[] sect=False [3] Prisma, “Prisma ORM Documentation.” Available: https://www.prisma.io/docs
+0362 p ['ReportNormal'] breaks=[] sect=False [4] Auth.js, “Auth.js Documentation.” Available: https://authjs.dev/
+0363 p ['ReportNormal'] breaks=[] sect=False [5] Tailwind Labs, “Tailwind CSS Documentation.” Available: https://tailwindcss.com/docs
+0364 p ['ReportNormal'] breaks=[] sect=False [6] Zod, “Zod Documentation.” Available: https://zod.dev/
+0365 p ['ReportNormal'] breaks=[] sect=False [7] Recharts, “Recharts Documentation.” Available: https://recharts.org/en-US/
+0366 p ['ReportNormal'] breaks=[] sect=False [8] OWASP Foundation, “OWASP Application Security Verification Standard (ASVS).” Available: https://owasp.org/www-project-application-security-verification-standard/
+0367 p ['ReportNormal'] breaks=[] sect=False [9] OWASP Foundation, “OWASP Top 10 Web Application Security Risks.” Available: https://owasp.org/www-project-top-ten/
+0368 sectPr [] breaks=[] sect=True 

@@ -1,6 +1,7 @@
 import React from "react";
 import { requireAuth } from "@/lib/auth-helpers";
 import db from "@/lib/db";
+import { publicationSearchWhere } from "@/server/queries/publication-search";
 import Link from "next/link";
 import {
   BookOpen,
@@ -19,10 +20,11 @@ export default async function UserPublicationsPage({
 }) {
   const user = await requireAuth();
   const { status, search } = await searchParams;
+  const query = search?.trim() || "";
 
-  // Query user-owned publications strictly from DB
+  // Search only within the signed-in user's publications.
   const rawPublications = await db.publication.findMany({
-    where: { createdById: user.id },
+    where: { createdById: user.id, ...publicationSearchWhere(query) },
     orderBy: { updatedAt: "desc" },
     include: {
       department: true,
@@ -35,19 +37,10 @@ export default async function UserPublicationsPage({
     },
   });
 
-  // Client-safe filtering
+  // Keep status tab counts scoped to the current search.
   let publications = rawPublications;
   if (status && status !== "ALL") {
     publications = publications.filter((p) => p.status === status);
-  }
-  if (search) {
-    const q = search.toLowerCase();
-    publications = publications.filter(
-      (p) =>
-        p.title.toLowerCase().includes(q) ||
-        (p.venueName && p.venueName.toLowerCase().includes(q)) ||
-        (p.journal?.name && p.journal.name.toLowerCase().includes(q))
-    );
   }
 
   const statuses = [
@@ -83,6 +76,19 @@ export default async function UserPublicationsPage({
         </Link>
       </div>
 
+      {query && (
+        <p role="status" className="text-xs text-slate-600">
+          {publications.length} publication{publications.length === 1 ? "" : "s"} matching &quot;{query}&quot;.
+          {" "}
+          <Link
+            href={{ pathname: "/user/publications", query: status ? { status } : {} }}
+            className="font-semibold text-amber-700 hover:underline"
+          >
+            Clear search
+          </Link>
+        </p>
+      )}
+
       {/* Filter Tabs */}
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-3">
         {statuses.map((s) => {
@@ -90,7 +96,10 @@ export default async function UserPublicationsPage({
           return (
             <Link
               key={s.value}
-              href={`/user/publications?status=${s.value}${search ? `&search=${search}` : ""}`}
+              href={{
+                pathname: "/user/publications",
+                query: { status: s.value, ...(query ? { search: query } : {}) },
+              }}
               className={`rounded-xl px-3 py-1.5 text-xs font-bold transition-all ${
                 isActive
                   ? "bg-slate-900 text-white shadow-sm"
@@ -109,7 +118,9 @@ export default async function UserPublicationsPage({
           <BookOpen className="mx-auto h-10 w-10 text-slate-400" />
           <h2 className="mt-3 text-sm font-bold text-slate-800">No publications found</h2>
           <p className="mt-1 text-xs text-slate-500">
-            Click &quot;New Submission&quot; to register your latest paper.
+            {query
+              ? "Try a different title, DOI, author, or venue, or clear your search."
+              : "Click \"New Submission\" to register your latest paper."}
           </p>
         </div>
       ) : (

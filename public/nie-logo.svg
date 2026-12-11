@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 700" width="560" height="700" role="img" aria-label="The National Institute of Engineering, Mysuru emblem">
+  <defs>
+    <linearGradient id="gear" x1="280" y1="140" x2="280" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9B2C2C"/>
+      <stop offset="1" stop-color="#7C1D1D"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="280" y1="210" x2="280" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DCEBF9"/>
+      <stop offset="1" stop-color="#A9CFEC"/>
+    </linearGradient>
+    <clipPath id="disc">
+      <circle cx="280" cy="300" r="90"/>
+    </clipPath>
+    <g id="star">
+      <polygon points="0,-30 6.74,-9.27 28.53,-9.27 10.9,3.54 17.63,24.27 0,11.46 -17.63,24.27 -10.9,3.54 -28.53,-9.27 -6.74,-9.27"/>
+    </g>
+    <g id="wave">
+      <path d="M190 348 Q200 343 210 348 T230 348 T250 348 T270 348 T290 348 T310 348 T330 348 T350 348 T370 348" fill="none" stroke="#22306B" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+    </g>
+    <path id="tooth" d="M256 180 H304 L296 140 H264 Z"/>
+  </defs>
+
+  <path
+    d="M280 18 C258 54 214 78 160 88 C116 96 66 98 22 90 L22 250 C22 376 74 486 162 564 C200 598 242 632 280 664 C318 632 360 598 398 564 C486 486 538 376 538 250 L538 90 C494 98 444 96 400 88 C346 78 302 54 280 18 Z"
+    fill="#FFFFFF" stroke="#1E2756" stroke-width="20" stroke-linejoin="round"/>
+
+  <g fill="#1E2756">
+    <use href="#star" transform="translate(280 104) scale(0.95)"/>
+    <use href="#star" transform="translate(150 140) scale(0.6)"/>
+    <use href="#star" transform="translate(410 140) scale(0.6)"/>
+  </g>
+
+  <g fill="url(#gear)">
+    <use href="#tooth" transform="rotate(0.0 280 300)"/>
+    <use href="#tooth" transform="rotate(22.5 280 300)"/>
+    <use href="#tooth" transform="rotate(45.0 280 300)"/>
+    <use href="#tooth" transform="rotate(67.5 280 300)"/>
+    <use href="#tooth" transform="rotate(90.0 280 300)"/>
+    <use href="#tooth" transform="rotate(112.5 280 300)"/>
+    <use href="#tooth" transform="rotate(135.0 280 300)"/>
+    <use href="#tooth" transform="rotate(157.5 280 300)"/>
+    <use href="#tooth" transform="rotate(180.0 280 300)"/>
+    <use href="#tooth" transform="rotate(202.5 280 300)"/>
+    <use href="#tooth" transform="rotate(225.0 280 300)"/>
+    <use href="#tooth" transform="rotate(247.5 280 300)"/>
+    <use href="#tooth" transform="rotate(270.0 280 300)"/>
+    <use href="#tooth" transform="rotate(292.5 280 300)"/>
+    <use href="#tooth" transform="rotate(315.0 280 300)"/>
+    <use href="#tooth" transform="rotate(337.5 280 300)"/>
+    <circle cx="280" cy="300" r="134"/>
+  </g>
+
+  <circle cx="280" cy="300" r="108" fill="#FFFFFF"/>
+  <circle cx="280" cy="300" r="90" fill="url(#sky)"/>
+
+  <g clip-path="url(#disc)">
+    <g fill="none" stroke="#22306B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M252 234 L238 318 M252 234 L266 318"/>
+      <path d="M234 258 H270 M238 276 H266"/>
+      <path d="M240 276 L264 296 M264 276 L240 296 M242 296 L262 314 M262 296 L242 314"/>
+      <path d="M243 246 H261"/>
+
+      <path d="M306 244 L293 318 M306 244 L319 318"/>
+      <path d="M289 266 H323 M293 282 H319"/>
+      <path d="M295 282 L317 300 M317 282 L295 300 M297 300 L315 316 M315 300 L297 316"/>
+      <path d="M298 255 H314"/>
+
+      <path d="M222 302 C250 322 310 322 338 302" stroke-width="2.6"/>
+      <path d="M222 302 L198 334 M338 302 L362 334" stroke-width="2.2"/>
+      <path d="M236 309 V331 M250 314 V331 M264 316.5 V331 M280 317.5 V331 M296 316.5 V331 M310 314 V331 M324 309 V331" stroke-width="1.2"/>
+    </g>
+
+    <g fill="#22306B">
+      <rect x="218" y="300" width="7" height="34" rx="1.5"/>
+      <rect x="333" y="300" width="7" height="34" rx="1.5"/>
+      <rect x="196" y="331" width="168" height="5" rx="2"/>
+    </g>
+
+    <use href="#wave"/>
+    <use href="#wave" transform="translate(0 9)"/>
+    <use href="#wave" transform="translate(0 18)"/>
+    <use href="#wave" transform="translate(0 27)"/>
+  </g>
+
+  <g fill="#1E2756">
+    <path d="M196 582 V500 H214 L238 564 V500 H256 V582 H238 L214 520 V582 Z"/>
+    <rect x="270" y="500" width="20" height="82"/>
+    <path d="M298 500 H362 V518 H318 V531 H354 V549 H318 V564 H362 V582 H298 Z"/>
+  </g>
+</svg>

@@ -1,6 +1,7 @@
 import db from "@/lib/db";
 import { logger } from "@/lib/logger";
 import { Prisma, PublicationStatus, ScopusQuartile, PublicationType } from "@prisma/client";
+import { publicationSearchWhere } from "@/server/queries/publication-search";
 
 export async function getPublicationStats() {
   try {
@@ -39,9 +40,10 @@ export async function getPublicationStats() {
   }
 }
 
-export async function getRecentPublications(limit = 5) {
+export async function getRecentPublications(limit = 5, search?: string) {
   try {
     const publications = await db.publication.findMany({
+      where: publicationSearchWhere(search),
       take: limit,
       orderBy: { createdAt: "desc" },
       include: {
@@ -84,21 +86,8 @@ export async function getAdminPublications(params: AdminPublicationQueryParams) 
     const limit = Math.min(100, Math.max(1, params.limit || 10));
     const skip = (page - 1) * limit;
 
-    const where: Prisma.PublicationWhereInput = {};
-
-    // Search term across title, doi, venueName, journal.name, createdBy, and author names
-    if (params.search && params.search.trim()) {
-      const query = params.search.trim();
-      where.OR = [
-        { title: { contains: query, mode: "insensitive" } },
-        { doi: { contains: query, mode: "insensitive" } },
-        { venueName: { contains: query, mode: "insensitive" } },
-        { journal: { name: { contains: query, mode: "insensitive" } } },
-        { createdBy: { name: { contains: query, mode: "insensitive" } } },
-        { createdBy: { email: { contains: query, mode: "insensitive" } } },
-        { authors: { some: { authorName: { contains: query, mode: "insensitive" } } } },
-      ];
-    }
+    const where: Prisma.PublicationWhereInput = publicationSearchWhere(params.search);
+    const conditions: Prisma.PublicationWhereInput[] = [];
 
     // Department filter
     if (params.departmentId && params.departmentId !== "ALL") {
@@ -112,11 +101,12 @@ export async function getAdminPublications(params: AdminPublicationQueryParams) 
 
     // Faculty / Submitter filter
     if (params.facultyId && params.facultyId !== "ALL") {
-      where.OR = [
-        ...(where.OR || []),
-        { createdById: params.facultyId },
-        { authors: { some: { userId: params.facultyId } } },
-      ];
+      conditions.push({
+        OR: [
+          { createdById: params.facultyId },
+          { authors: { some: { userId: params.facultyId } } },
+        ],
+      });
     }
 
     // Status filter
@@ -154,12 +144,18 @@ export async function getAdminPublications(params: AdminPublicationQueryParams) 
       if (!isNaN(yearNum)) {
         const startDate = new Date(`${yearNum}-01-01T00:00:00.000Z`);
         const endDate = new Date(`${yearNum}-12-31T23:59:59.999Z`);
-        where.OR = [
-          { publicationDate: { gte: startDate, lte: endDate } },
-          { submissionDate: { gte: startDate, lte: endDate } },
-          { createdAt: { gte: startDate, lte: endDate } },
-        ];
+        conditions.push({
+          OR: [
+            { publicationDate: { gte: startDate, lte: endDate } },
+            { submissionDate: { gte: startDate, lte: endDate } },
+            { createdAt: { gte: startDate, lte: endDate } },
+          ],
+        });
       }
+    }
+
+    if (conditions.length > 0) {
+      where.AND = conditions;
     }
 
     // Sorting

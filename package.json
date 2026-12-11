@@ -12,6 +12,7 @@
     "prisma:seed": "prisma db seed",
     "prisma:studio": "prisma studio",
     "test:db": "tsx src/server/db-test.ts",
+    "test:search": "NODE_ENV=test tsx --test src/server/tests/publication-search.test.ts",
     "test": "tsx src/server/test-phase15-comprehensive.ts"
   },
   "prisma": {

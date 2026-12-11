@@ -1,0 +1,270 @@
+[
+  {
+    "anchor": "report_heading_1000",
+    "label": "CHAPTER 1: INTRODUCTION"
+  },
+  {
+    "anchor": "report_heading_1001",
+    "label": "1.1 Overview"
+  },
+  {
+    "anchor": "report_heading_1002",
+    "label": "1.2 Objectives"
+  },
+  {
+    "anchor": "report_heading_1003",
+    "label": "1.3 Need of the Project"
+  },
+  {
+    "anchor": "report_heading_1004",
+    "label": "1.4 Existing System and Drawbacks"
+  },
+  {
+    "anchor": "report_heading_1005",
+    "label": "1.5 Proposed System"
+  },
+  {
+    "anchor": "report_heading_1006",
+    "label": "CHAPTER 2: LITERATURE SURVEY"
+  },
+  {
+    "anchor": "report_heading_1007",
+    "label": "2.1 Research Information Management Systems"
+  },
+  {
+    "anchor": "report_heading_1008",
+    "label": "2.2 Workflow and Approval Management"
+  },
+  {
+    "anchor": "report_heading_1009",
+    "label": "2.3 Relational Database Design"
+  },
+  {
+    "anchor": "report_heading_1010",
+    "label": "2.4 Web Application Security and Access Control"
+  },
+  {
+    "anchor": "report_heading_1011",
+    "label": "2.5 Data Visualization and Institutional Analytics"
+  },
+  {
+    "anchor": "report_heading_1012",
+    "label": "2.6 Summary and Research Gap"
+  },
+  {
+    "anchor": "report_heading_1013",
+    "label": "CHAPTER 3: SYSTEM REQUIREMENTS AND SPECIFICATIONS"
+  },
+  {
+    "anchor": "report_heading_1014",
+    "label": "3.1 Software Requirements"
+  },
+  {
+    "anchor": "report_heading_1016",
+    "label": "3.2 Hardware Requirements"
+  },
+  {
+    "anchor": "report_heading_1018",
+    "label": "3.3 Functional Requirements"
+  },
+  {
+    "anchor": "report_heading_1019",
+    "label": "3.4 Non-Functional Requirements"
+  },
+  {
+    "anchor": "report_heading_1020",
+    "label": "CHAPTER 4: SYSTEM DESIGN AND ANALYSIS"
+  },
+  {
+    "anchor": "report_heading_1021",
+    "label": "4.1 High-Level Design"
+  },
+  {
+    "anchor": "report_heading_1024",
+    "label": "4.2 Detailed-Level Design"
+  },
+  {
+    "anchor": "report_heading_1027",
+    "label": "4.3 Publication Workflow / Sequence"
+  },
+  {
+    "anchor": "report_heading_1029",
+    "label": "4.4 Use Case Design"
+  },
+  {
+    "anchor": "report_heading_1031",
+    "label": "4.5 Functional Use Case Specifications"
+  },
+  {
+    "anchor": "report_heading_1032",
+    "label": "CHAPTER 5: IMPLEMENTATION"
+  },
+  {
+    "anchor": "report_heading_1033",
+    "label": "5.1 Application Modules"
+  },
+  {
+    "anchor": "report_heading_1034",
+    "label": "5.1.1 Authentication and Role-Based Access"
+  },
+  {
+    "anchor": "report_heading_1035",
+    "label": "5.1.2 Publication Submission Module"
+  },
+  {
+    "anchor": "report_heading_1036",
+    "label": "5.1.3 Administrative Approval Module"
+  },
+  {
+    "anchor": "report_heading_1037",
+    "label": "5.1.4 Analytics and Reporting Module"
+  },
+  {
+    "anchor": "report_heading_1038",
+    "label": "5.1.5 Excel Import and Data Quality"
+  },
+  {
+    "anchor": "report_heading_1039",
+    "label": "CHAPTER 6: SYSTEM TESTING"
+  },
+  {
+    "anchor": "report_heading_1040",
+    "label": "6.1 Types of Testing"
+  },
+  {
+    "anchor": "report_heading_1041",
+    "label": "6.2 Test Cases"
+  },
+  {
+    "anchor": "report_heading_1043",
+    "label": "6.3 Detailed Test Case Breakdown"
+  },
+  {
+    "anchor": "report_heading_1044",
+    "label": "CHAPTER 7: RESULTS AND SCREENSHOTS"
+  },
+  {
+    "anchor": "report_heading_1045",
+    "label": "7.1 Login and Role-Based Landing Pages"
+  },
+  {
+    "anchor": "report_heading_1047",
+    "label": "7.2 User Dashboard and Publication Form"
+  },
+  {
+    "anchor": "report_heading_1052",
+    "label": "7.3 Admin Approval Queue"
+  },
+  {
+    "anchor": "report_heading_1055",
+    "label": "7.4 Dynamic Analytics Dashboard"
+  },
+  {
+    "anchor": "report_heading_1059",
+    "label": "7.5 Excel Import and Data Quality"
+  },
+  {
+    "anchor": "report_heading_1063",
+    "label": "CHAPTER 8: CONCLUSION AND FUTURE ENHANCEMENTS"
+  },
+  {
+    "anchor": "report_heading_1064",
+    "label": "8.1 Conclusion"
+  },
+  {
+    "anchor": "report_heading_1065",
+    "label": "8.2 Future Enhancements"
+  },
+  {
+    "anchor": "report_heading_1066",
+    "label": "CHAPTER 9: REFERENCES"
+  },
+  {
+    "anchor": "report_caption_1023",
+    "label": "Figure 4.1: High-Level Architecture of the Publication Management System"
+  },
+  {
+    "anchor": "report_caption_1026",
+    "label": "Figure 4.2: Core Data Relationships"
+  },
+  {
+    "anchor": "report_caption_1028",
+    "label": "Figure 4.3: Publication Submission and Approval Sequence"
+  },
+  {
+    "anchor": "report_caption_1030",
+    "label": "Figure 4.4: USER and ADMIN Use Cases"
+  },
+  {
+    "anchor": "report_caption_1046",
+    "label": "Figure 7.1: Login Screen"
+  },
+  {
+    "anchor": "report_caption_1048",
+    "label": "Figure 7.2: Faculty Dashboard"
+  },
+  {
+    "anchor": "report_caption_1049",
+    "label": "Figure 7.3: New Publication Form"
+  },
+  {
+    "anchor": "report_caption_1050",
+    "label": "Figure 7.4: Faculty Publication List"
+  },
+  {
+    "anchor": "report_caption_1051",
+    "label": "Figure 7.5: Notification Centre"
+  },
+  {
+    "anchor": "report_caption_1053",
+    "label": "Figure 7.6: Institutional Admin Dashboard"
+  },
+  {
+    "anchor": "report_caption_1054",
+    "label": "Figure 7.7: Administrative Approval Queue"
+  },
+  {
+    "anchor": "report_caption_1056",
+    "label": "Figure 7.8: Analytics Filters and KPI Cards"
+  },
+  {
+    "anchor": "report_caption_1057",
+    "label": "Figure 7.9: Publication and Department Charts"
+  },
+  {
+    "anchor": "report_caption_1058",
+    "label": "Figure 7.10: Publication Types, Research Areas and Faculty Breakdown"
+  },
+  {
+    "anchor": "report_caption_1060",
+    "label": "Figure 7.11: Excel Import and Batch History"
+  },
+  {
+    "anchor": "report_caption_1061",
+    "label": "Figure 7.12: Institutional Reports and Export"
+  },
+  {
+    "anchor": "report_caption_1062",
+    "label": "Figure 7.13: Data Quality Dashboard"
+  },
+  {
+    "anchor": "report_caption_1015",
+    "label": "Table 3.1: Software Requirements"
+  },
+  {
+    "anchor": "report_caption_1017",
+    "label": "Table 3.2: Hardware Requirements"
+  },
+  {
+    "anchor": "report_caption_1022",
+    "label": "Table 4.1: Application Layers"
+  },
+  {
+    "anchor": "report_caption_1025",
+    "label": "Table 4.2: Core Database Entities"
+  },
+  {
+    "anchor": "report_caption_1042",
+    "label": "Table 6.1: System Test Cases"
+  }
+]

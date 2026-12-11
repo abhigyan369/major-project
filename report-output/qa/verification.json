@@ -1,0 +1,91 @@
+{
+  "pages": 27,
+  "front_matter_pages": 7,
+  "body_pages": 20,
+  "chapters": [
+    {
+      "chapter": 1,
+      "physical_page": 8,
+      "printed_page": 1
+    },
+    {
+      "chapter": 2,
+      "physical_page": 9,
+      "printed_page": 2
+    },
+    {
+      "chapter": 3,
+      "physical_page": 10,
+      "printed_page": 3
+    },
+    {
+      "chapter": 4,
+      "physical_page": 11,
+      "printed_page": 4
+    },
+    {
+      "chapter": 5,
+      "physical_page": 16,
+      "printed_page": 9
+    },
+    {
+      "chapter": 6,
+      "physical_page": 17,
+      "printed_page": 10
+    },
+    {
+      "chapter": 7,
+      "physical_page": 19,
+      "printed_page": 12
+    },
+    {
+      "chapter": 8,
+      "physical_page": 26,
+      "printed_page": 19
+    },
+    {
+      "chapter": 9,
+      "physical_page": 27,
+      "printed_page": 20
+    }
+  ],
+  "page_references": 67,
+  "changed_parts": [
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "word/footer1.xml",
+    "word/footer2.xml",
+    "word/settings.xml"
+  ],
+  "added_parts": [
+    "word/media/report-figure-4-1.png",
+    "word/media/report-figure-4-2.png",
+    "word/media/report-figure-4-3.png",
+    "word/media/report-figure-4-4.png"
+  ],
+  "initial_page_comparison": {
+    "1": {
+      "identical_above_footer": true,
+      "difference_box": null
+    },
+    "2": {
+      "identical_above_footer": true,
+      "difference_box": null
+    },
+    "3": {
+      "identical_above_footer": true,
+      "difference_box": null
+    },
+    "5": {
+      "identical_above_footer": true,
+      "difference_box": null
+    }
+  },
+  "source_unchanged": true,
+  "test_execution": "not run; twelve cases explicitly unverified",
+  "visual_review": {
+    "all_pages_inspected": true,
+    "pages_unchanged_after_diagram_adjustment": 26,
+    "adjusted_page": 12
+  }
+}

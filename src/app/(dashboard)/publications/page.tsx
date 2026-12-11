@@ -5,8 +5,14 @@ import { BookOpen, Filter, Search, Plus } from "lucide-react";
 
 export const revalidate = 0;
 
-export default async function PublicationsPage() {
-  const publications = await getRecentPublications(20);
+export default async function PublicationsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ search?: string }>;
+}) {
+  const { search } = await searchParams;
+  const query = search?.trim() || "";
+  const publications = await getRecentPublications(20, query);
 
   return (
     <div className="space-y-6">
@@ -29,14 +35,24 @@ export default async function PublicationsPage() {
 
       {/* Filter / Search Bar */}
       <div className="flex flex-col sm:flex-row gap-3 items-center justify-between bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
-        <div className="relative w-full sm:w-80">
-          <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+        <form action="/publications" method="get" role="search" aria-label="Repository search" className="relative w-full sm:w-80">
           <input
-            type="text"
+            key={query}
+            type="search"
+            name="search"
+            aria-label="Search repository publications"
+            defaultValue={query}
             placeholder="Search by title, author, DOI..."
             className="h-9 w-full rounded-lg border border-slate-200 bg-slate-50 pl-9 pr-4 text-xs text-slate-800 focus:outline-none focus:ring-1 focus:ring-slate-400"
           />
-        </div>
+          <button
+            type="submit"
+            aria-label="Search repository"
+            className="absolute left-1 top-1/2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-md text-slate-500 hover:bg-slate-200 focus:outline-none focus:ring-2 focus:ring-slate-400"
+          >
+            <Search className="h-4 w-4" />
+          </button>
+        </form>
 
         <div className="flex items-center gap-2 w-full sm:w-auto justify-end">
           <button className="flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50">
@@ -52,10 +68,12 @@ export default async function PublicationsPage() {
           <div className="p-12 text-center space-y-3">
             <BookOpen className="mx-auto h-10 w-10 text-slate-300" />
             <h3 className="text-sm font-semibold text-slate-700">
-              No publications created yet
+              {query ? "No publications found" : "No publications created yet"}
             </h3>
             <p className="text-xs text-slate-500 max-w-sm mx-auto">
-              Phase 1 application shell is active. Legacy Excel data migration will take place in Phase 2.
+              {query
+                ? "Try a different title, DOI, author, or venue."
+                : "New publications will appear here once they have been registered."}
             </p>
           </div>
         ) : (

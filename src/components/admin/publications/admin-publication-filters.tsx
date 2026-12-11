@@ -88,7 +88,9 @@ export function AdminPublicationFilters({
 
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    updateFilters({ search: searchInput });
+    const query = searchInput.trim();
+    setSearchInput(query);
+    updateFilters({ search: query });
   };
 
   const handleReset = () => {
@@ -116,7 +118,8 @@ export function AdminPublicationFilters({
         <form onSubmit={handleSearchSubmit} className="flex-1 flex items-center gap-2 min-w-0">
           <div className="relative flex-1">
             <input
-              type="text"
+              type="search"
+              aria-label="Search institutional publications"
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
               placeholder="Search across title, author name, journal, or DOI..."

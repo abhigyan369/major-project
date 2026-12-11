@@ -9,15 +9,6 @@ export default auth((req) => {
   const isLoggedIn = !!req.auth;
   const userRole = req.auth?.user?.role;
 
-  // Handle Root Redirect
-  if (pathname === "/") {
-    if (!isLoggedIn) {
-      return NextResponse.redirect(new URL("/login", req.nextUrl.origin));
-    }
-    const target = userRole === "ADMIN" ? "/admin/dashboard" : "/user/dashboard";
-    return NextResponse.redirect(new URL(target, req.nextUrl.origin));
-  }
-
   // Enforce ADMIN Route Protection (/admin/*)
   if (pathname.startsWith("/admin")) {
     if (!isLoggedIn) {
@@ -42,7 +33,7 @@ export default auth((req) => {
   }
 
   // Prevent logged-in users from seeing login page
-  if (pathname === "/login" && isLoggedIn) {
+  if ((pathname === "/login" || pathname === "/signup") && isLoggedIn) {
     const target = userRole === "ADMIN" ? "/admin/dashboard" : "/user/dashboard";
     return NextResponse.redirect(new URL(target, req.nextUrl.origin));
   }
@@ -51,5 +42,5 @@ export default auth((req) => {
 });
 
 export const config = {
-  matcher: ["/", "/admin/:path*", "/user/:path*", "/login"],
+  matcher: ["/admin/:path*", "/user/:path*", "/login", "/signup"],
 };
